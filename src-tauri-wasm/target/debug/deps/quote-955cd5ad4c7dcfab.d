@@ -1,0 +1,13 @@
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/debug/deps/quote-955cd5ad4c7dcfab.d: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ext.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/format.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ident_fragment.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/to_tokens.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/runtime.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/spanned.rs
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/debug/deps/libquote-955cd5ad4c7dcfab.rlib: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ext.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/format.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ident_fragment.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/to_tokens.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/runtime.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/spanned.rs
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/debug/deps/libquote-955cd5ad4c7dcfab.rmeta: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ext.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/format.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ident_fragment.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/to_tokens.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/runtime.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/spanned.rs
+
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/lib.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ext.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/format.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/ident_fragment.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/to_tokens.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/runtime.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.43/src/spanned.rs:

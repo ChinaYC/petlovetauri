@@ -1,0 +1,66 @@
+# Nginx 配置示例
+# 用于部署构建后的前端应用（包含 WASM 支持）
+
+server {
+    listen 80;
+    server_name your-domain.com;  # 替换为你的域名或 IP
+    
+    root /path/to/petlovetauri/dist;  # 替换为实际的 dist 目录路径
+    index index.html;
+
+    # 启用 gzip 压缩
+    gzip on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css text/xml text/javascript application/javascript application/xml+rss application/json application/wasm;
+
+    # 配置 WASM 文件的 MIME 类型（重要！）
+    location ~* \.wasm$ {
+        add_header Content-Type application/wasm;
+        # 启用 CORS（如果需要）
+        add_header Access-Control-Allow-Origin *;
+        # 缓存 WASM 文件
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # 配置 JavaScript 和 CSS 文件
+    location ~* \.(js|css)$ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # 配置静态资源
+    location /assets/ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # 配置 WASM 目录
+    location /wasm/ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+        add_header Content-Type application/wasm;
+    }
+
+    # SPA 路由支持（Vue Router）
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # 安全头
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-XSS-Protection "1; mode=block" always;
+}
+
+# HTTPS 配置（推荐用于生产环境）
+# server {
+#     listen 443 ssl http2;
+#     server_name your-domain.com;
+#     
+#     ssl_certificate /path/to/certificate.crt;
+#     ssl_certificate_key /path/to/private.key;
+#     
+#     # ... 其他配置同上 ...
+# }

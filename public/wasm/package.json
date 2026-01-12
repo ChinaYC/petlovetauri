@@ -1,0 +1,15 @@
+{
+  "name": "petlovetauri-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "petlovetauri_wasm_bg.wasm",
+    "petlovetauri_wasm.js",
+    "petlovetauri_wasm.d.ts"
+  ],
+  "main": "petlovetauri_wasm.js",
+  "types": "petlovetauri_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

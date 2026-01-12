@@ -1,0 +1,27 @@
+{
+  "name": "petlovetauri",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "setup:java21": "./setup-java21.sh",
+    "build:wasm": "./setup-java21.sh bash -c 'cd src-tauri-wasm && wasm-pack build --target web --out-dir ../../src/wasm && mkdir -p ../../public/wasm && cp -r ../../src/wasm/* ../../public/wasm/'",
+    "build:wasm:dev": "./setup-java21.sh bash -c 'cd src-tauri-wasm && wasm-pack build --target web --out-dir ../../src/wasm --dev && mkdir -p ../../public/wasm && cp -r ../../src/wasm/* ../../public/wasm/'"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3",
+    "vue-tsc": "^2.1.10",
+    "@tauri-apps/cli": "^2"
+  }
+}

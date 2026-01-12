@@ -1,0 +1,11 @@
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/serde_wasm_bindgen-4b7ce7072352a3dc.d: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/error.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/ser.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/../README.md
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/libserde_wasm_bindgen-4b7ce7072352a3dc.rlib: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/error.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/ser.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/../README.md
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/libserde_wasm_bindgen-4b7ce7072352a3dc.rmeta: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/error.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/ser.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/../README.md
+
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/lib.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/de.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/error.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/ser.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-wasm-bindgen-0.6.5/src/../README.md:

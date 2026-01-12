@@ -1,0 +1,33 @@
+[build]
+# Android 构建配置
+android = true
+# iOS 构建配置（如果需要）
+ios = false
+
+[android]
+# Android 包名（通常与 tauri.conf.json 中的 identifier 一致）
+package = "com.liulog.petlovetauri"
+# 最低支持的 Android SDK 版本
+min_sdk_version = 21
+# 目标 Android SDK 版本
+target_sdk_version = 34
+# 编译 SDK 版本
+compile_sdk_version = 34
+
+[android.app]
+# 应用标签（显示名称）
+label = "petlovetauri"
+# 应用图标（相对于 src-tauri 目录）
+icon = "icons/icon.png"
+
+[android.build]
+# Gradle 配置
+gradle_path = "gen/android/gradle"
+# 是否启用 ProGuard/R8 代码混淆
+minify_enabled = false
+
+[android.permissions]
+# Android 权限配置
+# 示例：
+# - "android.permission.INTERNET"
+# - "android.permission.ACCESS_NETWORK_STATE"

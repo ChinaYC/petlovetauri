@@ -1,0 +1,14 @@
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/serde-7c5295e83110ba86.d: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/integer128.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/mod.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/ser.rs /Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/build/serde-8d441b44e2d994d1/out/private.rs
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/libserde-7c5295e83110ba86.rlib: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/integer128.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/mod.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/ser.rs /Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/build/serde-8d441b44e2d994d1/out/private.rs
+
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/deps/libserde-7c5295e83110ba86.rmeta: /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/lib.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/integer128.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/mod.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/de.rs /Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/ser.rs /Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/build/serde-8d441b44e2d994d1/out/private.rs
+
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/lib.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/integer128.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/mod.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/de.rs:
+/Users/liam/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/serde-1.0.228/src/private/ser.rs:
+/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/build/serde-8d441b44e2d994d1/out/private.rs:
+
+# env-dep:OUT_DIR=/Volumes/T7/code/Rust/petlovetauri/src-tauri-wasm/target/wasm32-unknown-unknown/release/build/serde-8d441b44e2d994d1/out
